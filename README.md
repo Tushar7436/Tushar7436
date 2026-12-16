@@ -9,9 +9,14 @@ Full-stack engineer in India. I design the system, write the backend, ship the a
 ## Selected work
 
 <a href="https://explaino.app"><img src="assets/work-explaino.svg" width="100%" alt="Explaino: screen recordings in, polished how-to videos out. My own product, live at explaino.app. Built with Go, TypeScript and Rust."></a>
-<img src="assets/work-company.svg" width="100%" alt="Websites for companies: built sites that integrate with companies like BMW, and presented to companies like JSW.">
+<a href="https://modmymini.justsigns.co.in/studio"><img src="assets/work-mini.svg" width="100%" alt="3D design studio for MINI, a BMW brand: style a Cooper or Countryman in the browser, with paint, stickers and each part of the car."></a>
+<a href="https://jetour-jsw.web.app/studio"><img src="assets/work-jetour.svg" width="100%" alt="3D design studio for JETOUR, JSW: try designs and paint on the car in 3D and view it from every side."></a>
+<a href="https://play.google.com/store/apps/details?id=com.justsigns.app"><img src="assets/work-justsigns.svg" width="100%" alt="Just Signs app: shopping app for an online sign store, on Android and iOS. React Native."></a>
+<a href="https://play.google.com/store/apps/details?id=in.plus91.india"><img src="assets/work-p91.svg" width="100%" alt="P91 India app: one login for the ERP, sales teams and service partners, on Android and iOS."></a>
 <a href="https://github.com/Tushar7436/Airline-Backend"><img src="assets/work-airline.svg" width="100%" alt="Airline booking backend: flight booking split into separate services, with its own notification service. JavaScript."></a>
 <a href="https://github.com/Tushar7436/repairshop"><img src="assets/work-repairshop.svg" width="100%" alt="Repair shop manager: full-stack system that runs a repair shop's customers and tickets. Next.js and PostgreSQL."></a>
+
+**Get the apps:** Just Signs on [Google Play](https://play.google.com/store/apps/details?id=com.justsigns.app) and the [App Store](https://apps.apple.com/in/app/justsigns/id1477302492) · P91 India on [Google Play](https://play.google.com/store/apps/details?id=in.plus91.india) and the [App Store](https://apps.apple.com/in/app/p91-pulse/id6792646265)
 
 ## What I build with
 
