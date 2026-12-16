@@ -1,47 +1,22 @@
-<!-- Profile Header -->
-<h1 align="center">👋 Hi, I'm Tushar Agarwal</h1>
-<h3 align="center">🚀 Full Stack Developer | System Designer | India</h3>
+<p align="center"><a href="https://tushar7436.github.io/Tushar7436/"><img src="assets/hero.svg" width="100%" alt="Tushar Agarwal builds whole systems. An ASCII desk scene lit by a moving spotlight. Opens the interactive version."></a></p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tushar7436&label=Profile%20Views&color=0e75b6&style=flat" alt="tushar7436" />
-</p>
+Full-stack engineer in India. I design the system, write the backend, ship the app and run it in the cloud. Right now I'm building [Explaino](https://explaino.app).
 
----
+**[Open the interactive version](https://tushar7436.github.io/Tushar7436/)**, where the light follows your mouse.
 
-### 🌟 About Me  
-- 🔭 Currently working with **Next.js & System Design**
-- ☁️ Hands on AWS services (EC2, S3, API, VPC) 
-- 🌱 Exploring the path to becoming a **Full Stack Developer**  
-- 💬 Ask me about **Web Development, Engineering Problems, and System Design**  
-- 📫 Reach me at **tushar7436@gmail.com**
+<img src="assets/marquee.svg" width="100%" alt="Golang, Rust, React Native, Hasura, Redis, AI agents, orchestration, Docker, CI/CD, AWS">
 
----
+## Selected work
 
-### 🤝 Connect with Me  
-<p align="left">
-  <a href="https://codepen.io/tushar-agarwal-the-flexboxer" target="_blank">
-    <img src="https://skillicons.dev/icons?i=codepen" height="40" alt="CodePen"/>
-  </a>
-  <a href="https://www.linkedin.com/in/tushar-agarwal001/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn"/>
-  </a>
-</p>
+<a href="https://explaino.app"><img src="assets/work-explaino.svg" width="100%" alt="Explaino: screen recordings in, polished how-to videos out. My own product, live at explaino.app. Built with Go, TypeScript and Rust."></a>
+<img src="assets/work-company.svg" width="100%" alt="Websites for companies: built sites that integrate with companies like BMW, and presented to companies like JSW.">
+<a href="https://github.com/Tushar7436/Airline-Backend"><img src="assets/work-airline.svg" width="100%" alt="Airline booking backend: flight booking split into separate services, with its own notification service. JavaScript."></a>
+<a href="https://github.com/Tushar7436/repairshop"><img src="assets/work-repairshop.svg" width="100%" alt="Repair shop manager: full-stack system that runs a repair shop's customers and tickets. Next.js and PostgreSQL."></a>
 
----
+## What I build with
 
-### 🛠️ Languages & Tools  
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,react,tailwind,docker,mongodb,typescript,nextjs,postgres,firebase" />
-</p>
+<img src="assets/stack.svg" width="100%" alt="Apps: React, Next.js, React Native, Tailwind. Services: Golang, Rust, TypeScript, Python. AI: Claude, ChatGPT, AI agents, orchestration. Data: Hasura, PostgreSQL, Redis, caching. Delivery: Docker, CI/CD, GitHub Actions, WSL. AWS: EC2, S3, RDS, Lightsail, CloudWatch, CloudTrail.">
 
----
+## Ask me about my stack
 
-### 📊 GitHub Stats  
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=tushar7436&show_icons=true&locale=en&layout=compact&theme=radical" alt="Top Languages" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api?username=tushar7436&show_icons=true&locale=en&theme=radical" alt="GitHub Stats" height="150"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tushar7436&theme=radical" alt="GitHub Streak"/>
-</p>
+[tushar7436@gmail.com](mailto:tushar7436@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tushar-agarwal001/) · [explaino.app](https://explaino.app)
