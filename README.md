@@ -20,7 +20,7 @@ Full-stack engineer in India. I design the system, write the backend, ship the a
 
 ## What I build with
 
-<img src="assets/stack.svg" width="100%" alt="Apps: React, Next.js, React Native, Tailwind. Services: Golang, Rust, TypeScript, Python. AI: Claude, ChatGPT, AI agents, orchestration. Data: Hasura, PostgreSQL, Redis, caching. Delivery: Docker, CI/CD, GitHub Actions, WSL. AWS: EC2, S3, RDS, Lightsail, CloudWatch, CloudTrail.">
+<img src="assets/stack.svg" width="100%" alt="Apps: React, Next.js, React Native, Tailwind. Services: Golang, Rust, TypeScript, Python. AI: Claude, ChatGPT, AI agents, Multi-agent networks, Orchestration, Context engineering, RAG, MCP. Data: Hasura, PostgreSQL, MySQL, MongoDB, Redis, Caching. Delivery: Docker, CI/CD, GitHub Actions. AWS: EC2, S3, RDS, Lightsail, CloudWatch, CloudTrail.">
 
 ## Ask me about my stack
 
